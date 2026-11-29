@@ -6,7 +6,7 @@ Each project is a self-contained folder with its own README, tests and CI.
 | # | Project | Focus | Status |
 |---|---|---|---|
 | 01 | [linux-devops-toolkit](01-linux-devops-toolkit) | Linux, Bash, Python, C++, systemd, testing | done (v1.0.0) |
-| 02 | taskflow-microservices | Docker, CI/CD, Node.js, Python, BA, QA | planned |
+| 02 | taskflow-microservices | Docker, CI/CD, Node.js, Python, BA, QA | in progress |
 | 03 | aws-iac-platform | Terraform, Ansible, AWS | planned |
 | 04 | observability-stack | Prometheus, Grafana, Loki, alerting | planned |
 | 05 | qa-automation | Playwright, k6, quality gates | planned |
